@@ -1,0 +1,11 @@
+# Submission checklist
+- [x] Final HTML, README, data documentation and final 10-slide PDF with QR code included.
+- [x] Revised technical report included.
+- [x] JavaScript syntax and isolated logic tests passed.
+- [x] Common exposed credential patterns scanned; no matches found in HTML.
+- [ ] Complete full browser smoke testing; local Chromium could not launch in the packaging environment.
+- [ ] Confirm the actual responsibilities for each of the three team members (the technical report contains placeholders).
+- [ ] Create a public GitHub repository or grant instructor access if private.
+- [ ] Add Isaiah Manning, Robert Van Valzah and Jayden Hall as collaborators. GitHub usernames are not provided.
+- [ ] Each team member should commit their actual contributions with clear messages.
+- [ ] Submit the GitHub repository URL to the course portal before the deadline.

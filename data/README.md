@@ -1,0 +1,2 @@
+# Dataset
+The athlete dataset is embedded as the JavaScript `LEGENDS` object in [code/index.html](../code/index.html). It is not duplicated into an external file so the app remains self-contained. It includes career-stat snapshots and accomplishments organized by sport and football position. Missing values may occur and the data is not a live feed. Statistics should be verified against authoritative sources before interpreting results as factual.
